@@ -1,0 +1,49 @@
+/**:
+  ros__parameters:
+    one_topic_per_imu: false             # bool    publish one topic per IMU or one mono topic #default true
+    mtw_topic_name: "xsens_imu_data"    # string  Topic name for the mono topic or prefix of the topic name for one topic per IMU
+
+xsens_mtw_manager:
+  ros__parameters:
+    ros2_rate: 60                      # int     ROS2 data publish rate #default 100
+    imu_rate: 60                       # int     see supported update rates [120, 100, 80, 60, 40] #default 100
+    imu_reset_on_record: true           # bool    reset IMU orientation on record start
+    radio_channel: 25                   # int     range: 11 to 25
+    use_magnetometer: true             # bool    for quaternion orientation calculation #default false
+
+    use_synchronization: true           # bool    Use synchronization with the Xsens MTw Manager
+    synchronization_topic: "xsens_sync" # string  Topic name for synchronization messages
+    synchronization_line: 1             # int     Select the synchronization line (1 or 2)
+
+xsens_mtw_visualization:
+  ros__parameters:
+    imu_spacing: 0.5                    # float   spacing between IMUs in meters
+    use_imu_mapping: true              # bool    use the IMU mapping to publish the TFs in a more comprehensible way #default false
+    imu_prefix: "00B4F4"                # string  prefix of the IMU IDs (e.g. "00B483"), only needed if imu mapping is enabled
+    imu_mapping:
+      [
+        "B0","HEAD",
+        "B8","STERNUM",
+        "A5","L_SHOULDER",
+        "A6","L_UPPER_ARM",
+        "AB","L_FORE_ARM",
+        "A9","L_HAND",
+        "AD","R_SHOULDER",
+        "AF","R_UPPER_ARM",
+        "B3","R_FORE_ARM",
+        "A4","R_HAND",
+        "AC","PELVIS",
+        "A7","L_UPPER_LEG",
+        "AA","L_LOWER_LEG",
+        "A3","L_FOOT",
+        "AE","R_UPPER_LEG",
+        "A8","R_LOWER_LEG",
+        "B5","R_FOOT",
+        "B4","PROP_1"
+      ]
+
+    # A dictionary for the imu_mapping would be more practical, but cannot be used in ROS2 parameters.
+    # Make sure to adjust the TF offsets in the xsens_mtw_visualization node when using a different setup.
+
+# Using wildcards (/**:):
+# https://docs.ros.org/en/humble/Tutorials/Intermediate/Launch/Using-ROS2-Launch-For-Large-Projects.html#using-wildcards-in-yaml-files

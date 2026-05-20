@@ -1,0 +1,74 @@
+id_prefix: 00B4F4
+devices:
+- suffix: B0
+  tag: HEAD
+  name: B0 - HEAD
+  enabled: true
+- suffix: B8
+  tag: STERNUM
+  name: B8 - STERN
+  enabled: true
+- suffix: A5
+  tag: L_SHOU
+  name: A5 - L SHOUDER
+  enabled: true
+- suffix: A6
+  tag: L_uARM
+  name: A6 - L_UPPER_ARM
+  enabled: true
+- suffix: AB
+  tag: L_fARM
+  name: AB - L_FORE_ARM
+  enabled: true
+- suffix: A9
+  tag: L_HAND
+  name: A9 - L_HAND
+  enabled: true
+- suffix: AD
+  tag: R_SHOU
+  name: AD - R_SHOULDER
+  enabled: true
+- suffix: AF
+  tag: R_uARM
+  name: AF - R_UPPER_ARM
+  enabled: true
+- suffix: B3
+  tag: R_fARM
+  name: B3 - R_FORE_ARM
+  enabled: true
+- suffix: A4
+  tag: R_HAND
+  name: A4 - R_HAND
+  enabled: true
+- suffix: AC
+  tag: PELV
+  name: AC - PELVIS
+  enabled: true
+- suffix: A7
+  tag: L_uLEG
+  name: A7 - L_UPPER_LEG
+  enabled: true
+- suffix: AA
+  tag: L_lLEG
+  name: AA - L_LOWER_LEG
+  enabled: true
+- suffix: A3
+  tag: L_FOOT
+  name: A3 - L_FOOT
+  enabled: true
+- suffix: AE
+  tag: R_uLEG
+  name: AE - R_UPPER_LEG
+  enabled: true
+- suffix: A8
+  tag: R_lLEG
+  name: A8 - R_LOWER_LEG
+  enabled: true
+- suffix: B5
+  tag: R_FOOT
+  name: B5 - R_FOOT
+  enabled: true
+- suffix: B4
+  tag: PROP_1
+  name: B4 - PROP_1
+  enabled: true
